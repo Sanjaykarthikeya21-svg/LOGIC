@@ -1,0 +1,6 @@
+{
+  "name": "Logic Lens",
+  "description": "An animation-first C programming learning platform for absolute beginners, featuring three-lens visual explanations, a C subset interpreter with step visualiser, interactive flowchart builder, reverse solver, 3D control-flow view, and live-synced Admin studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
